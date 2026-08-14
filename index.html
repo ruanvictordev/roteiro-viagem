@@ -3,281 +3,312 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cronograma Coringa de Gravação — Isabel Coêlho</title>
+<title>Cronograma Coringa de Gravação para Viagens</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --marsala:#5C2132;
-    --marsala-dark:#431725;
-    --offwhite:#F5F4F2;
-    --malva:#7A6268;
-    --ocre:#9E7345;
-    --cinza:#C2C2BE;
-    --ink:#2A1A1F;
+  :root {
+    --marsala: #5C2132;
+    --marsala-dark: #431725;
+    --offwhite: #F5F4F2;
+    --malva: #7A6268;
+    --ocre: #9E7345;
+    --cinza: #C2C2BE;
+    --ink: #2A1A1F;
   }
 
-  *{box-sizing:border-box;}
+  * { box-sizing: border-box; }
 
-  body{
-    margin:0;
-    background:var(--offwhite);
-    color:var(--ink);
-    font-family:'Montserrat',sans-serif;
-    font-weight:400;
-    line-height:1.55;
-  }
-
-  h1,h2,h3{
-    font-family:'Playfair Display',serif;
-    margin:0;
-    letter-spacing:.2px;
+  body {
+    margin: 0;
+    background: var(--offwhite);
+    color: var(--ink);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    line-height: 1.55;
   }
 
-  .script{
-    font-family:'Great Vibes',cursive;
-    color:var(--ocre);
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    letter-spacing: .2px;
   }
 
-  .hero{
-    background:var(--marsala);
-    color:var(--offwhite);
-    padding:72px 24px 96px;
-    position:relative;
-    overflow:hidden;
-  }
-  .hero::after{
-    content:"";
-    position:absolute;
-    right:-60px; top:-60px;
-    width:280px; height:280px;
-    border:1px solid rgba(245,244,242,.18);
-    border-radius:50%;
-  }
-  .hero::before{
-    content:"";
-    position:absolute;
-    right:20px; bottom:-90px;
-    width:200px; height:200px;
-    border:1px solid rgba(245,244,242,.12);
-    border-radius:50%;
-  }
-  .hero-inner{
-    max-width:760px;
-    margin:0 auto;
-    position:relative;
-    z-index:2;
-  }
-  .eyebrow{
-    text-transform:uppercase;
-    font-size:12px;
-    letter-spacing:3px;
-    color:var(--cinza);
-    margin-bottom:18px;
-    display:block;
-  }
-  .hero h1{
-    font-size:44px;
-    font-weight:700;
-    line-height:1.15;
-  }
-  .hero h1 span{ font-style:italic; font-weight:500; }
-  .hero p.lead{
-    margin-top:20px;
-    max-width:520px;
-    color:#E9DFE2;
-    font-weight:300;
-    font-size:16px;
+  .script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--ocre);
+    font-size: 52px;
   }
 
-  .strip{
-    max-width:760px;
-    margin:36px auto 0;
-    background:var(--offwhite);
-    color:var(--marsala-dark);
-    border-radius:10px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:16px 22px;
-    font-size:12px;
-    letter-spacing:1.5px;
-    text-transform:uppercase;
-    position:relative;
-    box-shadow:0 18px 40px rgba(0,0,0,.25);
+  .hero {
+    background: var(--marsala);
+    color: var(--offwhite);
+    padding: 72px 24px 96px;
+    position: relative;
+    overflow: hidden;
   }
-  .strip span{ opacity:.7; }
-  .strip b{ display:block; font-size:15px; letter-spacing:0; text-transform:none; font-family:'Playfair Display',serif; margin-top:2px; opacity:1;}
-
-  .progress-wrap{
-    max-width:760px;
-    margin:-40px auto 0;
-    position:relative;
-    z-index:3;
-    padding:0 24px;
+  .hero::after {
+    content: "";
+    position: absolute;
+    right: -60px; top: -60px;
+    width: 280px; height: 280px;
+    border: 1px solid rgba(245, 244, 242, .18);
+    border-radius: 50%;
   }
-  .progress-card{
-    background:#fff;
-    border:1px solid var(--cinza);
-    border-radius:12px;
-    padding:20px 24px;
-    display:flex;
-    align-items:center;
-    gap:18px;
-    box-shadow:0 10px 30px rgba(92,33,50,.08);
+  .hero::before {
+    content: "";
+    position: absolute;
+    right: 20px; bottom: -90px;
+    width: 200px; height: 200px;
+    border: 1px solid rgba(245, 244, 242, .12);
+    border-radius: 50%;
   }
-  .progress-track{
-    flex:1;
-    height:8px;
-    background:var(--offwhite);
-    border-radius:6px;
-    overflow:hidden;
-    border:1px solid var(--cinza);
+  .hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
   }
-  .progress-fill{
-    height:100%;
-    background:linear-gradient(90deg,var(--ocre),var(--marsala));
-    width:0%;
-    transition:width .4s ease;
+  .eyebrow {
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--cinza);
+    margin-bottom: 18px;
+    display: block;
   }
-  .progress-label{
-    font-size:13px;
-    color:var(--malva);
-    white-space:nowrap;
-    min-width:96px;
-    text-align:right;
+  .hero h1 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.15;
   }
-  .progress-label b{ color:var(--marsala); font-family:'Playfair Display',serif; font-size:15px;}
-
-  main{ max-width:760px; margin:0 auto; padding:56px 24px 100px; }
-  section{ margin-bottom:64px; }
-  .section-head{ margin-bottom:26px; }
-  .section-head .num{
-    font-family:'Great Vibes',cursive;
-    font-size:34px;
-    color:var(--ocre);
-    display:block;
-    line-height:1;
-  }
-  .section-head h2{ font-size:26px; color:var(--marsala-dark); margin-top:2px;}
-  .section-head p{ color:var(--malva); font-size:14px; margin-top:8px; max-width:520px;}
-
-  .checklist{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px;}
-  .check-item{
-    display:flex; align-items:flex-start; gap:12px;
-    background:#fff; border:1px solid var(--cinza); border-radius:10px;
-    padding:13px 16px; cursor:pointer; transition:border-color .2s, background .2s;
-  }
-  .check-item:hover{ border-color:var(--ocre); }
-  .check-item.done{ background:#FBF7EF; border-color:var(--ocre); }
-  .check-item input{ display:none; }
-  .box{
-    width:19px; height:19px; min-width:19px; border-radius:5px;
-    border:2px solid var(--malva); margin-top:2px;
-    display:flex; align-items:center; justify-content:center;
-    transition:background .2s, border-color .2s;
-  }
-  .check-item.done .box{ background:var(--ocre); border-color:var(--ocre); }
-  .box svg{ width:11px; height:11px; opacity:0; transition:opacity .15s; }
-  .check-item.done .box svg{ opacity:1; }
-  .check-item .txt{ font-size:14.5px; color:var(--ink); }
-  .check-item.done .txt{ color:var(--malva); text-decoration:line-through; text-decoration-color:var(--cinza); }
-
-  .timeline{ display:flex; flex-direction:column; gap:26px; }
-  .ticket{
-    position:relative;
-    background:#fff;
-    border:1px solid var(--cinza);
-    border-radius:14px;
-    display:grid;
-    grid-template-columns:74px 1fr;
-    overflow:hidden;
-  }
-  .ticket .stub{
-    background:var(--marsala);
-    color:var(--offwhite);
-    display:flex; flex-direction:column; align-items:center; justify-content:center;
-    padding:14px 6px;
-    position:relative;
-  }
-  .ticket .stub .n{ font-family:'Playfair Display',serif; font-size:26px; font-weight:700;}
-  .ticket .stub .lbl{ font-size:9px; letter-spacing:2px; text-transform:uppercase; opacity:.75; margin-top:4px; text-align:center;}
-  .ticket .perf{
-    position:relative;
-    width:0;
-    border-left:2px dashed rgba(245,244,242,.5);
-  }
-  .ticket .perf::before, .ticket .perf::after{
-    content:"";
-    position:absolute; left:-8px; width:16px; height:16px;
-    background:var(--offwhite); border-radius:50%;
-  }
-  .ticket .perf::before{ top:-8px; }
-  .ticket .perf::after{ bottom:-8px; }
-
-  .ticket .body{ padding:20px 22px 20px 26px; }
-  .ticket .body h3{ font-size:19px; color:var(--marsala-dark); margin-bottom:4px;}
-  .ticket .format-tag{
-    display:inline-block; font-size:10.5px; letter-spacing:1.2px; text-transform:uppercase;
-    color:var(--ocre); border:1px solid var(--ocre); border-radius:20px; padding:3px 10px; margin-bottom:12px;
-  }
-  .ticket .row-label{ font-size:11.5px; text-transform:uppercase; letter-spacing:1px; color:var(--malva); margin-top:12px; margin-bottom:6px;}
-  .ticket .capture{ font-size:14px; color:var(--ink); }
-  .ticket blockquote{
-    margin:6px 0 0; padding-left:12px; border-left:2px solid var(--cinza);
-    font-style:italic; color:var(--malva); font-size:13.5px;
-  }
-  .ticket blockquote + blockquote{ margin-top:6px; }
-
-  .ticket .mark{
-    margin-top:16px;
-    display:inline-flex; align-items:center; gap:9px;
-    cursor:pointer; user-select:none;
-    font-size:12.5px; letter-spacing:.5px; text-transform:uppercase; color:var(--malva);
-  }
-  .ticket .mark input{ display:none; }
-  .ticket .mark .box{ width:17px; height:17px; min-width:17px; }
-  .ticket.done{ box-shadow:0 0 0 2px var(--ocre) inset; }
-
-  .hooks{ display:flex; flex-direction:column; gap:10px; }
-  .hook{
-    background:var(--marsala); color:var(--offwhite);
-    padding:16px 20px; border-radius:10px; font-size:14.5px; font-style:italic;
-    position:relative; padding-left:34px;
-  }
-  .hook::before{
-    content:"\201C"; position:absolute; left:14px; top:8px;
-    font-family:'Playfair Display',serif; font-size:24px; color:var(--ocre); font-style:normal;
+  .hero h1 span { font-style: italic; font-weight: 500; }
+  .hero p.lead {
+    margin-top: 20px;
+    max-width: 520px;
+    color: #E9DFE2;
+    font-weight: 300;
+    font-size: 16px;
   }
 
-  .tips-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  .tip{ background:#fff; border:1px solid var(--cinza); border-radius:10px; padding:16px 18px;}
-  .tip .t-icon{ color:var(--ocre); font-family:'Playfair Display',serif; font-size:20px; font-weight:700; margin-bottom:6px; display:block;}
-  .tip p{ margin:0; font-size:13.5px; color:var(--ink); }
-
-  .compliance{
-    background:#fff; border:1.5px solid var(--marsala); border-radius:12px; padding:22px 24px;
+  .strip {
+    max-width: 760px;
+    margin: 36px auto 0;
+    background: var(--offwhite);
+    color: var(--marsala-dark);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 22px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    position: relative;
+    box-shadow: 0 18px 40px rgba(0,0,0,.25);
   }
-  .compliance h3{ color:var(--marsala-dark); font-size:18px; margin-bottom:10px;}
-  .compliance ul{ margin:0; padding-left:18px; color:var(--ink); font-size:14px;}
-  .compliance li{ margin-bottom:6px;}
+  .strip span { opacity: .7; }
+  .strip b { display: block; font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'Playfair Display', serif; margin-top: 2px; opacity: 1; }
 
-  footer{
-    text-align:center; padding:30px 24px 50px; color:var(--malva); font-size:12px;
+  .progress-wrap {
+    max-width: 760px;
+    margin: -40px auto 0;
+    position: relative;
+    z-index: 3;
+    padding: 0 24px;
   }
-  .reset-btn{
-    display:inline-block; margin-top:14px; background:none; border:1px solid var(--malva);
-    color:var(--malva); font-family:'Montserrat',sans-serif; font-size:11.5px; letter-spacing:1px;
-    text-transform:uppercase; padding:8px 16px; border-radius:20px; cursor:pointer;
+  .progress-card {
+    background: #fff;
+    border: 1px solid var(--cinza);
+    border-radius: 12px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 10px 30px rgba(92, 33, 50, .08);
   }
-  .reset-btn:hover{ border-color:var(--marsala); color:var(--marsala); }
+  .progress-track {
+    flex: 1;
+    height: 8px;
+    background: var(--offwhite);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--cinza);
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--ocre), var(--marsala));
+    width: 0%;
+    transition: width .4s ease;
+  }
+  .progress-label {
+    font-size: 13px;
+    color: var(--malva);
+    white-space: nowrap;
+    min-width: 96px;
+    text-align: right;
+  }
+  .progress-label b { color: var(--marsala); font-family: 'Playfair Display', serif; font-size: 15px; }
 
-  @media (max-width:600px){
-    .hero h1{ font-size:32px; }
-    .strip{ flex-direction:column; align-items:flex-start; gap:10px;}
-    .tips-grid{ grid-template-columns:1fr; }
-    .ticket{ grid-template-columns:56px 1fr; }
-    .ticket .stub .n{ font-size:20px;}
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 100px; }
+  section { margin-bottom: 64px; }
+  .section-head { margin-bottom: 26px; }
+  .section-head .num {
+    font-family: 'Great Vibes', cursive;
+    font-size: 34px;
+    color: var(--ocre);
+    display: block;
+    line-height: 1;
+  }
+  .section-head h2 { font-size: 26px; color: var(--marsala-dark); margin-top: 2px; }
+  .section-head p { color: var(--malva); font-size: 14px; margin-top: 8px; max-width: 520px; }
+
+  .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .check-item {
+    display: flex; align-items: flex-start; gap: 12px;
+    background: #fff; border: 1px solid var(--cinza); border-radius: 10px;
+    padding: 13px 16px; cursor: pointer; transition: border-color .2s, background .2s;
+  }
+  .check-item:hover { border-color: var(--ocre); }
+  .check-item.done { background: #FBF7EF; border-color: var(--ocre); }
+  .check-item input { display: none; }
+  .box {
+    width: 19px; height: 19px; min-width: 19px; border-radius: 5px;
+    border: 2px solid var(--malva); margin-top: 2px;
+    display: flex; align-items: center; justify-content: center;
+    transition: background .2s, border-color .2s;
+  }
+  .check-item.done .box { background: var(--ocre); border-color: var(--ocre); }
+  .box svg { width: 11px; height: 11px; opacity: 0; transition: opacity .15s; }
+  .check-item.done .box svg { opacity: 1; }
+  .check-item .txt { font-size: 14.5px; color: var(--ink); }
+  .check-item.done .txt { color: var(--malva); text-decoration: line-through; text-decoration-color: var(--cinza); }
+
+  .timeline { display: flex; flex-direction: column; gap: 26px; }
+  .ticket {
+    position: relative;
+    background: #fff;
+    border: 1px solid var(--cinza);
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: 74px 1fr;
+    overflow: hidden;
+  }
+  .ticket .stub {
+    background: var(--marsala);
+    color: var(--offwhite);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 14px 6px;
+    position: relative;
+  }
+  .ticket .stub .n { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; }
+  .ticket .stub .lbl { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; opacity: .75; margin-top: 4px; text-align: center; }
+  .ticket .perf {
+    position: relative;
+    width: 0;
+    border-left: 2px dashed rgba(245, 244, 242, .5);
+  }
+  .ticket .perf::before, .ticket .perf::after {
+    content: "";
+    position: absolute; left: -8px; width: 16px; height: 16px;
+    background: var(--offwhite); border-radius: 50%;
+  }
+  .ticket .perf::before { top: -8px; }
+  .ticket .perf::after { bottom: -8px; }
+
+  .ticket .body { padding: 20px 22px 20px 26px; }
+  .ticket .body h3 { font-size: 19px; color: var(--marsala-dark); margin-bottom: 4px; }
+  .ticket .format-tag {
+    display: inline-block; font-size: 10.5px; letter-spacing: 1.2px; text-transform: uppercase;
+    color: var(--ocre); border: 1px solid var(--ocre); border-radius: 20px; padding: 3px 10px; margin-bottom: 12px;
+  }
+  .ticket .row-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: 1px; color: var(--malva); margin-top: 12px; margin-bottom: 6px; }
+  .ticket .capture { font-size: 14px; color: var(--ink); }
+  .ticket blockquote {
+    margin: 6px 0 0; padding-left: 12px; border-left: 2px solid var(--cinza);
+    font-style: italic; color: var(--malva); font-size: 13.5px;
+  }
+  .ticket blockquote + blockquote { margin-top: 6px; }
+
+  .ticket .mark {
+    margin-top: 16px;
+    display: inline-flex; align-items: center; gap: 9px;
+    cursor: pointer; user-select: none;
+    font-size: 12.5px; letter-spacing: .5px; text-transform: uppercase; color: var(--malva);
+  }
+  .ticket .mark input { display: none; }
+  .ticket .mark .box { width: 17px; height: 17px; min-width: 17px; }
+  .ticket.done { box-shadow: 0 0 0 2px var(--ocre) inset; }
+
+  .hooks { display: flex; flex-direction: column; gap: 10px; }
+  .hook {
+    background: var(--marsala); color: var(--offwhite);
+    padding: 16px 20px; border-radius: 10px; font-size: 14.5px; font-style: italic;
+    position: relative; padding-left: 34px;
+  }
+  .hook::before {
+    content: "\201C"; position: absolute; left: 14px; top: 8px;
+    font-family: 'Playfair Display', serif; font-size: 24px; color: var(--ocre); font-style: normal;
+  }
+
+  .tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tip { background: #fff; border: 1px solid var(--cinza); border-radius: 10px; padding: 16px 18px; }
+  .tip .t-icon { color: var(--ocre); font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; margin-bottom: 6px; display: block; }
+  .tip p { margin: 0; font-size: 13.5px; color: var(--ink); }
+
+  .compliance {
+    background: #fff; border: 1.5px solid var(--marsala); border-radius: 12px; padding: 22px 24px;
+  }
+  .compliance h3 { color: var(--marsala-dark); font-size: 18px; margin-bottom: 10px; }
+  .compliance ul { margin: 0; padding-left: 18px; color: var(--ink); font-size: 14px; }
+  .compliance li { margin-bottom: 6px; }
+
+  footer {
+    text-align: center; padding: 30px 24px 50px; color: var(--malva); font-size: 12px;
+  }
+  .reset-btn {
+    display: inline-block; margin-top: 14px; background: none; border: 1px solid var(--malva);
+    color: var(--malva); font-family: 'Montserrat', sans-serif; font-size: 11.5px; letter-spacing: 1px;
+    text-transform: uppercase; padding: 8px 16px; border-radius: 20px; cursor: pointer;
+    transition: all .2s ease;
+  }
+  .reset-btn:hover { border-color: var(--marsala); color: var(--marsala); }
+
+  /* --- AJUSTES DE RESPONSIVIDADE --- */
+  @media (max-width: 600px) {
+    .hero { padding: 48px 20px 80px; }
+    .hero h1 { font-size: 32px; }
+    .script { font-size: 42px; line-height: 1.2; display: inline-block; }
+    .hero p.lead { font-size: 15px; }
+    
+    .strip { 
+      flex-direction: column; 
+      align-items: flex-start; 
+      gap: 14px; 
+      padding: 18px;
+    }
+    .strip div { width: 100%; }
+    
+    .progress-wrap { padding: 0 16px; margin-top: -30px; }
+    .progress-card { 
+      flex-direction: column; 
+      align-items: flex-start; 
+      gap: 12px; 
+      padding: 16px;
+    }
+    .progress-track { width: 100%; }
+    .progress-label { text-align: left; }
+    
+    main { padding: 48px 16px 80px; }
+    .section-head h2 { font-size: 22px; }
+    
+    .tips-grid { grid-template-columns: 1fr; }
+    .ticket { grid-template-columns: 56px 1fr; }
+    .ticket .stub .n { font-size: 22px; }
+    .ticket .body { padding: 16px; }
+    
+    .hook { font-size: 13.5px; padding: 14px 16px 14px 30px; }
+    .hook::before { left: 10px; top: 6px; }
   }
 </style>
 </head>
@@ -285,14 +316,14 @@
 
 <div class="hero">
   <div class="hero-inner">
-    <span class="eyebrow">Isabel Coêlho · Bastidores de viagem</span>
-    <h1>Cronograma <span class="script" style="font-size:52px;">coringa</span><br>de gravação</h1>
+    <span class="eyebrow">Bastidores de viagem</span>
+    <h1>Cronograma <span class="script">coringa</span><br>de gravação</h1>
     <p class="lead">Guia rápido de referência: o que captar em cada momento da viagem, ganchos prontos e checklist de entrega. Não precisa decorar nada — só apertar gravar.</p>
   </div>
   <div class="strip">
-    <div><span>Trajeto</span><b>Casa → Aeroporto</b></div>
-    <div><span>Compromisso</span><b>Evento profissional</b></div>
-    <div><span>Lazer</span><b>Maracanã</b></div>
+    <div><span>Trajeto</span><b>Casa → Embarque</b></div>
+    <div><span>Compromisso</span><b>Evento / Negócios</b></div>
+    <div><span>Momento Relax</span><b>Turismo / Lazer</b></div>
   </div>
 </div>
 
@@ -344,14 +375,14 @@
   <section id="sec-compliance">
     <div class="section-head">
       <span class="num">05</span>
-      <h2>Compliance OAB</h2>
+      <h2>Regras de Ouro (Boas Práticas)</h2>
     </div>
     <div class="compliance">
       <h3>Sempre lembrar</h3>
       <ul>
-        <li>Nunca prometer resultado ("vou ganhar seu processo", "seu benefício está garantido").</li>
-        <li>Não mencionar honorários ou valores em vídeo.</li>
-        <li>Tom sempre informativo/educativo, com CTA pro WhatsApp/direct.</li>
+        <li>Nunca prometer resultados irreais ou "milagrosos" em seus vídeos.</li>
+        <li>Cuidado com a exposição de terceiros ou valores sem o contexto correto.</li>
+        <li>Manter o tom sempre educativo, usando a chamada para ação (CTA) direto para seu canal oficial (Link da Bio/WhatsApp).</li>
       </ul>
     </div>
   </section>
@@ -368,7 +399,7 @@
 </main>
 
 <footer>
-  Cronograma coringa — reutilize em qualquer viagem futura.
+  Cronograma coringa — reutilize em qualquer viagem ou evento futuro.
   <br>
   <button class="reset-btn" id="resetBtn">Limpar progresso</button>
 </footer>
@@ -380,57 +411,57 @@ const antesItems = [
   "Celular 100% de bateria + powerbank na bolsa de mão",
   "Espaço livre no armazenamento (mínimo 5GB)",
   "Testar câmera e áudio antes de sair de casa",
-  "Fone/microfone de lapela, se tiver",
+  "Limpar a lente da câmera do celular",
   "Avisar a equipe que vem bastidor de viagem chegando"
 ];
 
 const entregaItems = [
-  "Subir os vídeos brutos numa pasta compartilhada (Drive)",
-  "Separar por momento (aeroporto, evento, Maracanã, família)",
-  "Marcar os trechos que ela achou melhores",
+  "Subir os vídeos brutos numa pasta compartilhada (Drive/Nuvem)",
+  "Separar por momento (viagem, evento, lazer, jantares)",
+  "Sinalizar ou marcar os trechos que você achou melhores",
   "Enviar pra edição em até 48h do retorno"
 ];
 
 const momentos = [
-  {n:1, titulo:"Saída de casa / trajeto até o aeroporto", formato:"Stories · Abertura de Reels",
-   captar:"Malas, saindo de casa, dentro do carro, ela contando animada o que vai fazer.",
-   ganchos:["Hoje é dia de viagem, mas o trabalho não fica pra trás.","Vou contar uma coisa que talvez você não saiba antes de embarcar..."]},
-  {n:2, titulo:"Aeroporto — check-in e espera", formato:"Reels fala-câmera",
-   captar:"Fila, sala de espera, ela sentada falando pra câmera com calma. Melhor momento pra gravar Reels falado, tem tempo parado.",
-   ganchos:["Enquanto espero meu voo, deixa eu te contar um direito que ninguém te conta...","Sabia que viajar não faz você perder o direito ao benefício? Deixa eu explicar."]},
-  {n:3, titulo:"Dentro do avião", formato:"Stories · B-roll silencioso",
-   captar:"Janelinha, decolagem, ela tranquila e sorrindo. Evitar falar alto — som do avião estraga o áudio.",
-   ganchos:["Voando, mas o WhatsApp do escritório continua ligado 😄","Nem no ar eu paro de pensar em como ajudar mais gente."]},
-  {n:4, titulo:"Chegada / desembarque", formato:"Stories rápido",
-   captar:"Saindo do avião, esteira de bagagem, primeira impressão do lugar.",
-   ganchos:["Cheguei! E olha só o que vim fazer aqui..."]},
-  {n:5, titulo:"Evento profissional", formato:"Reels de autoridade · Stories",
-   captar:"Chegada, credencial, ambiente, ela falando sobre o que vai aprender. Bastidor de networking sem expor rosto de terceiros sem autorização.",
-   ganchos:["Vim aqui pra me atualizar em benefício, porque quem para de estudar, para de defender direito.","Um dos temas mais importantes daqui é [tema] — e isso muda a vida de quem tem [benefício]."]},
-  {n:6, titulo:"Evento no Maracanã (lazer)", formato:"Stories · Bastidor pessoal",
-   captar:"Chegada no estádio, ambiente, momento com a família. Tom leve, sem forçar gancho jurídico.",
-   ganchos:["Advogada também tira um dia pra torcer 😄","Vim curtir, mas separei um segredo pra te contar depois — fica de olho."]},
-  {n:7, titulo:"Bastidores com a família", formato:"Stories · Trilha de Reels",
-   captar:"Momentos espontâneos, refeição, risadas, sem forçar fala pra câmera.",
+  {n:1, titulo:"Saída de casa / Trajeto inicial", formato:"Stories · Abertura de Reels",
+   captar:"Malas, saindo de casa, dentro do carro, você contando animado(a) o que vai fazer.",
+   ganchos:["Hoje é dia de viagem, mas a criação de conteúdo não para.","Vou contar um bastidor que vocês não veem todos os dias..."]},
+  {n:2, titulo:"Embarque — check-in e espera", formato:"Reels fala-câmera",
+   captar:"Fila, sala de espera, você sentado(a) falando pra câmera com calma. Melhor momento pra gravar Reels falado, tem tempo parado.",
+   ganchos:["Enquanto espero meu embarque, deixa eu te contar um segredo sobre [seu nicho]...","Sabia que mesmo viajando você pode aproveitar para [benefício do seu produto/serviço]?"]},
+  {n:3, titulo:"Em trânsito (Avião/Carro)", formato:"Stories · B-roll silencioso",
+   captar:"Janelinha, trajeto, você tranquilo(a). Evitar falar alto — som de motor estraga o áudio.",
+   ganchos:["No caminho, mas o WhatsApp da equipe continua a todo vapor 😄","Aproveitando o voo/trajeto para organizar as próximas novidades."]},
+  {n:4, titulo:"Chegada / Desembarque", formato:"Stories rápido",
+   captar:"Chegando no destino, pegando bagagem, primeira impressão do lugar.",
+   ganchos:["Cheguei! E olha só o que eu vim fazer aqui..."]},
+  {n:5, titulo:"Evento principal / Negócios", formato:"Reels de autoridade · Stories",
+   captar:"Chegada, credencial, ambiente, você falando sobre o que vai aprender/fazer. Bastidor de networking.",
+   ganchos:["Vim aqui pra me atualizar, porque quem para de estudar, para de entregar resultado.","Um dos temas mais importantes daqui é [tema] — e isso muda tudo para quem quer [solução]."]},
+  {n:6, titulo:"Turismo e Lazer", formato:"Stories · Bastidor pessoal",
+   captar:"Chegada no ponto turístico, ambiente, momento relax. Tom leve, humanizado, sem forçar vendas.",
+   ganchos:["Um pouquinho de descanso também faz parte do processo 😄","Vim curtir, mas separei um insight pra te contar depois — fica de olho."]},
+  {n:7, titulo:"Bastidores informais", formato:"Stories · Trilha de Reels",
+   captar:"Momentos espontâneos, refeições, risadas, sem forçar fala pra câmera.",
    ganchos:[]},
   {n:8, titulo:"Volta pra casa", formato:"Reels de fechamento",
-   captar:"Aeroporto de volta, resumo rápido da viagem.",
-   ganchos:["Voltando com a mala cheia de aprendizado pra trazer pra vocês."]}
+   captar:"Caminho de volta, resumo rápido do que foi a viagem.",
+   ganchos:["Voltando com a bagagem cheia de aprendizado pra trazer pra vocês!"]}
 ];
 
 const hooksExtras = [
-  "O INSS não te conta, mas eu te conto: mesmo [contexto], seu direito continua valendo.",
-  "Trabalhador, presta atenção nisso mesmo se você não estiver viajando.",
-  "Recebi uma pergunta antes de viajar que quero responder aqui."
+  "A maioria não te conta, mas eu te conto: mesmo [contexto da dor do cliente], você pode [benefício].",
+  "Presta atenção nessa dica mesmo se você não estiver viajando hoje.",
+  "Recebi uma pergunta no direct antes de embarcar que eu quero responder aqui."
 ];
 
 const tips = [
-  {t:"Vertical", d:"Sempre 9:16, até no B-roll."},
-  {t:"Luz", d:"De frente — evitar gravar contra janela ou sol nas costas."},
-  {t:"Áudio", d:"Ambiente com ruído? Preferir B-roll sem fala + legenda por cima."},
-  {t:"Duração", d:"Blocos curtos de 15-30s por ideia, mais fácil de cortar."},
-  {t:"Respiro", d:"Captar 2-3s de silêncio antes/depois da fala, ajuda no corte."},
-  {t:"Volume", d:"Gravar mais do que precisa — sobrar é melhor que faltar."}
+  {t:"Vertical", d:"Sempre 9:16, até nos vídeos sem fala (B-roll)."},
+  {t:"Luz", d:"De frente para o rosto — evitar gravar contra a janela ou o sol."},
+  {t:"Áudio", d:"Ambiente com ruído? Prefira gravar vídeo mudo e usar narração/legenda depois."},
+  {t:"Duração", d:"Blocos curtos de 15-30s por ideia, fica mais fácil de cortar e não errar."},
+  {t:"Respiro", d:"Grave 3 segundos em silêncio antes de falar e depois de terminar, ajuda a edição."},
+  {t:"Volume", d:"Grave um pouquinho a mais do que precisa — sobrar é melhor que faltar."}
 ];
 
 function renderChecklist(containerId, items, prefix){
@@ -480,7 +511,7 @@ renderTimeline();
 renderHooks();
 renderTips();
 
-const STORAGE_KEY = 'cronograma-viagem-checklist-state';
+const STORAGE_KEY = 'cronograma-viagem-checklist-state-v2';
 let state = {};
 
 function allIds(){
@@ -518,9 +549,10 @@ function applyStateToDOM(){
 
 async function loadState(){
   try{
-    const result = await window.storage.get(STORAGE_KEY, false);
-    if(result && result.value){
-      state = JSON.parse(result.value);
+    // Usando localStorage padrão em vez de window.storage (evita erros em navegadores comuns)
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if(saved){
+      state = JSON.parse(saved);
     }
   }catch(err){
     state = {};
@@ -530,7 +562,7 @@ async function loadState(){
 
 async function saveState(){
   try{
-    await window.storage.set(STORAGE_KEY, JSON.stringify(state), false);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
   }catch(err){
     console.error('Não foi possível salvar o progresso agora.', err);
   }
@@ -552,12 +584,12 @@ document.addEventListener('click', (e)=>{
   }
 });
 
-document.getElementById('resetBtn').addEventListener('click', async ()=>{
+document.getElementById('resetBtn').addEventListener('click', ()=>{
   if(!confirm('Limpar todo o progresso do checklist?')) return;
   state = {};
   applyStateToDOM();
   try{
-    await window.storage.delete(STORAGE_KEY, false);
+    localStorage.removeItem(STORAGE_KEY);
   }catch(err){}
 });
 
