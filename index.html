@@ -3,9 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Cronograma Coringa de Gravação — Bastidores</title>
+
+<title>Cronograma de viagem</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <style>
   :root {
     --marsala: #5C2132;
@@ -17,9 +20,12 @@
     --ink: #2A1A1F;
   }
 
-  * { box-sizing: border-box; }
+  * {
+    box-sizing: border-box;
+  }
 
-  html, body {
+  html,
+  body {
     margin: 0;
     padding: 0;
     width: 100%;
@@ -34,7 +40,9 @@
     line-height: 1.55;
   }
 
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     font-family: 'Playfair Display', serif;
     margin: 0;
     letter-spacing: .2px;
@@ -45,6 +53,10 @@
     color: var(--ocre);
   }
 
+  /* =========================
+     HERO
+  ========================= */
+
   .hero {
     background: var(--marsala);
     color: var(--offwhite);
@@ -52,28 +64,36 @@
     position: relative;
     overflow: hidden;
   }
+
   .hero::after {
     content: "";
     position: absolute;
-    right: -60px; top: -60px;
-    width: 280px; height: 280px;
+    right: -60px;
+    top: -60px;
+    width: 280px;
+    height: 280px;
     border: 1px solid rgba(245,244,242,.18);
     border-radius: 50%;
   }
+
   .hero::before {
     content: "";
     position: absolute;
-    right: 20px; bottom: -90px;
-    width: 200px; height: 200px;
+    right: 20px;
+    bottom: -90px;
+    width: 200px;
+    height: 200px;
     border: 1px solid rgba(245,244,242,.12);
     border-radius: 50%;
   }
+
   .hero-inner {
     max-width: 760px;
     margin: 0 auto;
     position: relative;
     z-index: 2;
   }
+
   .eyebrow {
     text-transform: uppercase;
     font-size: 12px;
@@ -82,17 +102,20 @@
     margin-bottom: 18px;
     display: block;
   }
+
   .hero h1 {
     font-size: clamp(32px, 7vw, 44px);
     font-weight: 700;
     line-height: 1.2;
   }
-  .hero h1 span { 
-    font-style: italic; 
-    font-weight: 500; 
+
+  .hero h1 span {
+    font-style: italic;
+    font-weight: 500;
     font-size: clamp(40px, 9vw, 56px);
     display: inline-block;
   }
+
   .hero p.lead {
     margin-top: 20px;
     max-width: 520px;
@@ -101,33 +124,9 @@
     font-size: clamp(14px, 4vw, 16px);
   }
 
-  .strip {
-    max-width: 760px;
-    margin: 36px auto 0;
-    background: var(--offwhite);
-    color: var(--marsala-dark);
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 22px;
-    font-size: 12px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    position: relative;
-    box-shadow: 0 18px 40px rgba(0,0,0,.25);
-    z-index: 2;
-  }
-  .strip span { opacity: .7; }
-  .strip b { 
-    display: block; 
-    font-size: 15px; 
-    letter-spacing: 0; 
-    text-transform: none; 
-    font-family: 'Playfair Display', serif; 
-    margin-top: 2px; 
-    opacity: 1;
-  }
+  /* =========================
+     PROGRESSO
+  ========================= */
 
   .progress-wrap {
     max-width: 760px;
@@ -136,6 +135,7 @@
     z-index: 3;
     padding: 0 24px;
   }
+
   .progress-card {
     background: #fff;
     border: 1px solid var(--cinza);
@@ -146,6 +146,7 @@
     gap: 18px;
     box-shadow: 0 10px 30px rgba(92,33,50,.08);
   }
+
   .progress-track {
     flex: 1;
     height: 8px;
@@ -155,31 +156,45 @@
     overflow: hidden;
     border: 1px solid var(--cinza);
   }
+
   .progress-fill {
     height: 100%;
     background: linear-gradient(90deg, var(--ocre), var(--marsala));
     width: 0%;
     transition: width .4s ease;
   }
+
   .progress-label {
     font-size: 13px;
     color: var(--malva);
     white-space: nowrap;
     text-align: right;
   }
-  .progress-label b { 
-    color: var(--marsala); 
-    font-family: 'Playfair Display', serif; 
+
+  .progress-label b {
+    color: var(--marsala);
+    font-family: 'Playfair Display', serif;
     font-size: 15px;
   }
 
-  main { 
-    max-width: 760px; 
-    margin: 0 auto; 
-    padding: 56px 24px 100px; 
+  /* =========================
+     MAIN
+  ========================= */
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 100px;
   }
-  section { margin-bottom: 64px; }
-  .section-head { margin-bottom: 26px; }
+
+  section {
+    margin-bottom: 64px;
+  }
+
+  .section-head {
+    margin-bottom: 26px;
+  }
+
   .section-head .num {
     font-family: 'Great Vibes', cursive;
     font-size: clamp(28px, 6vw, 34px);
@@ -187,469 +202,1572 @@
     display: block;
     line-height: 1;
   }
-  .section-head h2 { 
-    font-size: clamp(22px, 6vw, 26px); 
-    color: var(--marsala-dark); 
+
+  .section-head h2 {
+    font-size: clamp(22px, 6vw, 26px);
+    color: var(--marsala-dark);
     margin-top: 2px;
   }
-  .section-head p { 
-    color: var(--malva); 
-    font-size: 14px; 
-    margin-top: 8px; 
+
+  .section-head p {
+    color: var(--malva);
+    font-size: 14px;
+    margin-top: 8px;
     max-width: 520px;
   }
 
-  .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;}
-  .check-item {
-    display: flex; align-items: flex-start; gap: 12px;
-    background: #fff; border: 1px solid var(--cinza); border-radius: 10px;
-    padding: 14px 16px; cursor: pointer; transition: border-color .2s, background .2s;
-  }
-  .check-item:hover { border-color: var(--ocre); }
-  .check-item.done { background: #FBF7EF; border-color: var(--ocre); }
-  .check-item input { display: none; }
-  .box {
-    width: 20px; height: 20px; min-width: 20px; border-radius: 5px;
-    border: 2px solid var(--malva); margin-top: 2px;
-    display: flex; align-items: center; justify-content: center;
-    transition: background .2s, border-color .2s;
-  }
-  .check-item.done .box { background: var(--ocre); border-color: var(--ocre); }
-  .box svg { width: 12px; height: 12px; opacity: 0; transition: opacity .15s; }
-  .check-item.done .box svg { opacity: 1; }
-  .check-item .txt { font-size: 14.5px; color: var(--ink); line-height: 1.4; }
-  .check-item.done .txt { color: var(--malva); text-decoration: line-through; text-decoration-color: var(--cinza); }
+  /* =========================
+     CHECKLIST
+  ========================= */
 
-  /* LINHA DO TEMPO / TICKETS */
-  .timeline { display: flex; flex-direction: column; gap: 26px; }
-  
+  .checklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid var(--cinza);
+    border-radius: 10px;
+    padding: 14px 16px;
+    cursor: pointer;
+    transition:
+      border-color .2s,
+      background .2s,
+      transform .15s;
+  }
+
+  .check-item:hover {
+    border-color: var(--ocre);
+  }
+
+  .check-item:active {
+    transform: scale(.99);
+  }
+
+  .check-item.done {
+    background: #FBF7EF;
+    border-color: var(--ocre);
+  }
+
+  .check-item input {
+    display: none;
+  }
+
+  .box {
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    border-radius: 5px;
+    border: 2px solid var(--malva);
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition:
+      background .2s,
+      border-color .2s;
+  }
+
+  .check-item.done .box {
+    background: var(--ocre);
+    border-color: var(--ocre);
+  }
+
+  .box svg {
+    width: 12px;
+    height: 12px;
+    opacity: 0;
+    transition: opacity .15s;
+  }
+
+  .check-item.done .box svg {
+    opacity: 1;
+  }
+
+  .check-item .txt {
+    font-size: 14.5px;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .check-item.done .txt {
+    color: var(--malva);
+    text-decoration: line-through;
+    text-decoration-color: var(--cinza);
+  }
+
+  /* =========================
+     TIMELINE / TICKETS
+  ========================= */
+
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
   .ticket {
     position: relative;
     background: #fff;
     border: 1px solid var(--cinza);
     border-radius: 14px;
     display: grid;
-    grid-template-columns: 74px 0px 1fr; 
+    grid-template-columns: 74px 0px 1fr;
     overflow: hidden;
+    transition: box-shadow .2s;
   }
-  
+
+  .ticket.done {
+    box-shadow: 0 0 0 2px var(--ocre) inset;
+  }
+
   .ticket .stub {
     background: var(--marsala);
     color: var(--offwhite);
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     padding: 14px 6px;
     position: relative;
   }
-  .ticket .stub .n { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700;}
-  .ticket .stub .lbl { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; opacity: .75; margin-top: 4px; text-align: center;}
-  
+
+  .ticket .stub .n {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  .ticket .stub .lbl {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: .75;
+    margin-top: 4px;
+    text-align: center;
+  }
+
   .ticket .perf {
     position: relative;
     width: 0;
     border-left: 2px dashed rgba(245,244,242,.5);
   }
-  .ticket .perf::before, .ticket .perf::after {
-    content: "";
-    position: absolute; left: -8px; width: 16px; height: 16px;
-    background: var(--offwhite); border-radius: 50%;
-  }
-  .ticket .perf::before { top: -8px; }
-  .ticket .perf::after { bottom: -8px; }
 
-  .ticket .body { 
+  .ticket .perf::before,
+  .ticket .perf::after {
+    content: "";
+    position: absolute;
+    left: -8px;
+    width: 16px;
+    height: 16px;
+    background: var(--offwhite);
+    border-radius: 50%;
+  }
+
+  .ticket .perf::before {
+    top: -8px;
+  }
+
+  .ticket .perf::after {
+    bottom: -8px;
+  }
+
+  .ticket .body {
     padding: 20px 22px 20px 26px;
     min-width: 0;
   }
-  .ticket .body h3 { font-size: 19px; color: var(--marsala-dark); margin-bottom: 6px; line-height: 1.3;}
+
+  .ticket .body h3 {
+    font-size: 19px;
+    color: var(--marsala-dark);
+    margin-bottom: 6px;
+    line-height: 1.3;
+  }
+
   .ticket .format-tag {
-    display: inline-block; font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase;
-    color: var(--ocre); border: 1px solid var(--ocre); border-radius: 20px; padding: 4px 10px; margin-bottom: 12px;
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--ocre);
+    border: 1px solid var(--ocre);
+    border-radius: 20px;
+    padding: 4px 10px;
+    margin-bottom: 12px;
   }
-  .ticket .row-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--malva); margin-top: 12px; margin-bottom: 6px;}
-  .ticket .capture { font-size: 14px; color: var(--ink); line-height: 1.5; }
+
+  .ticket .row-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--malva);
+    margin-top: 12px;
+    margin-bottom: 6px;
+  }
+
+  .ticket .capture {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
   .ticket blockquote {
-    margin: 6px 0 0; padding-left: 12px; border-left: 2px solid var(--cinza);
-    font-style: italic; color: var(--malva); font-size: 13.5px; line-height: 1.5;
+    margin: 6px 0 0;
+    padding-left: 12px;
+    border-left: 2px solid var(--cinza);
+    font-style: italic;
+    color: var(--malva);
+    font-size: 13.5px;
+    line-height: 1.5;
   }
-  .ticket blockquote + blockquote { margin-top: 8px; }
+
+  .ticket blockquote + blockquote {
+    margin-top: 8px;
+  }
 
   .ticket .mark {
     margin-top: 18px;
-    display: inline-flex; align-items: center; gap: 9px;
-    cursor: pointer; user-select: none;
-    font-size: 13px; letter-spacing: .5px; text-transform: uppercase; color: var(--malva);
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    user-select: none;
+    font-size: 13px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: var(--malva);
     font-weight: 500;
   }
-  .ticket .mark input { display: none; }
-  .ticket .mark .box { width: 18px; height: 18px; min-width: 18px; margin-top: 0; }
-  .ticket.done { box-shadow: 0 0 0 2px var(--ocre) inset; }
 
-  .hooks { display: flex; flex-direction: column; gap: 12px; }
+  .ticket .mark input {
+    display: none;
+  }
+
+  .ticket .mark .box {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    margin-top: 0;
+  }
+
+  /* =========================
+     GANCHOS
+  ========================= */
+
+  .hooks {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
   .hook {
-    background: var(--marsala); color: var(--offwhite);
-    padding: 16px 20px; border-radius: 10px; font-size: 14.5px; font-style: italic;
-    position: relative; padding-left: 38px; line-height: 1.5;
-  }
-  .hook::before {
-    content: "\201C"; position: absolute; left: 14px; top: 10px;
-    font-family: 'Playfair Display', serif; font-size: 26px; color: var(--ocre); font-style: normal;
+    background: var(--marsala);
+    color: var(--offwhite);
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-size: 14.5px;
+    font-style: italic;
+    position: relative;
+    padding-left: 38px;
+    line-height: 1.5;
   }
 
-  .tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .tip { background: #fff; border: 1px solid var(--cinza); border-radius: 10px; padding: 18px;}
-  .tip .t-icon { color: var(--ocre); font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; margin-bottom: 6px; display: block;}
-  .tip p { margin: 0; font-size: 13.5px; color: var(--ink); line-height: 1.5; }
+  .hook::before {
+    content: "\201C";
+    position: absolute;
+    left: 14px;
+    top: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--ocre);
+    font-style: normal;
+  }
+
+  /* =========================
+     DICAS
+  ========================= */
+
+  .tips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .tip {
+    background: #fff;
+    border: 1px solid var(--cinza);
+    border-radius: 10px;
+    padding: 18px;
+  }
+
+  .tip .t-icon {
+    color: var(--ocre);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .tip p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  /* =========================
+     COMPLIANCE
+  ========================= */
 
   .compliance {
-    background: #fff; border: 1.5px solid var(--marsala); border-radius: 12px; padding: 22px 24px;
+    background: #fff;
+    border: 1.5px solid var(--marsala);
+    border-radius: 12px;
+    padding: 22px 24px;
   }
-  .compliance h3 { color: var(--marsala-dark); font-size: 18px; margin-bottom: 12px;}
-  .compliance ul { margin: 0; padding-left: 18px; color: var(--ink); font-size: 14px;}
-  .compliance li { margin-bottom: 8px;}
+
+  .compliance h3 {
+    color: var(--marsala-dark);
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .compliance ul {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--ink);
+    font-size: 14px;
+  }
+
+  .compliance li {
+    margin-bottom: 8px;
+  }
+
+  /* =========================
+     FOOTER
+  ========================= */
 
   footer {
-    text-align: center; padding: 30px 24px 50px; color: var(--malva); font-size: 12px;
+    text-align: center;
+    padding: 30px 24px 50px;
+    color: var(--malva);
+    font-size: 12px;
   }
+
   .reset-btn {
-    display: inline-block; margin-top: 14px; background: none; border: 1px solid var(--malva);
-    color: var(--malva); font-family: 'Montserrat', sans-serif; font-size: 11.5px; letter-spacing: 1px;
-    text-transform: uppercase; padding: 8px 16px; border-radius: 20px; cursor: pointer; transition: all .2s;
+    display: inline-block;
+    margin-top: 14px;
+    background: none;
+    border: 1px solid var(--malva);
+    color: var(--malva);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11.5px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all .2s;
   }
-  .reset-btn:hover { border-color: var(--marsala); color: var(--marsala); }
+
+  .reset-btn:hover {
+    border-color: var(--marsala);
+    color: var(--marsala);
+  }
+
+  /* =========================
+     MOBILE
+  ========================= */
 
   @media (max-width: 600px) {
-    .hero { padding: 48px 20px 100px; }
-    
-    .strip { 
-      flex-direction: column; 
-      align-items: stretch; 
-      padding: 0;
-      gap: 0;
-    }
-    .strip > div {
-      display: flex;
-      flex-direction: column; 
-      align-items: flex-start;
-      padding: 12px 20px;
-      border-bottom: 1px solid #EBEAE8;
-      gap: 4px;
-    }
-    .strip > div:last-child { border-bottom: none; }
-    .strip b { font-size: 14px; }
 
-    .progress-wrap { margin-top: -24px; padding: 0 20px;}
-    
+    .hero {
+      padding: 48px 20px 100px;
+    }
+
+    .progress-wrap {
+      margin-top: -24px;
+      padding: 0 20px;
+    }
+
     .progress-card {
-      flex-direction: column; 
+      flex-direction: column;
       align-items: flex-start;
       gap: 12px;
       padding: 16px 20px;
     }
-    .progress-label { text-align: left; }
-    
-    main { padding: 48px 20px 80px; }
-    section { margin-bottom: 48px; }
 
-    .tips-grid { grid-template-columns: 1fr; }
-    
-    .ticket { 
-      grid-template-columns: 56px 0px 1fr; 
+    .progress-label {
+      text-align: left;
     }
-    .ticket .stub .n { font-size: 20px; }
-    .ticket .stub .lbl { font-size: 8px; letter-spacing: 1px;}
-    
-    .ticket .body { padding: 16px 14px 16px 18px; }
-    .ticket .body h3 { font-size: 17px; }
-    
-    .check-item { padding: 12px 14px; }
-    
-    .compliance { padding: 18px; }
+
+    main {
+      padding: 48px 20px 80px;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    .tips-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .ticket {
+      grid-template-columns: 56px 0px 1fr;
+    }
+
+    .ticket .stub .n {
+      font-size: 20px;
+    }
+
+    .ticket .stub .lbl {
+      font-size: 8px;
+      letter-spacing: 1px;
+    }
+
+    .ticket .body {
+      padding: 16px 14px 16px 18px;
+    }
+
+    .ticket .body h3 {
+      font-size: 17px;
+    }
+
+    .check-item {
+      padding: 12px 14px;
+    }
+
+    .compliance {
+      padding: 18px;
+    }
   }
 </style>
 </head>
+
 <body>
+
+<!-- =========================
+     HERO
+========================= -->
 
 <div class="hero">
   <div class="hero-inner">
-    <span class="eyebrow">Bastidores · Guia Prático</span>
-    <h1>Cronograma de gravação</h1>
-    <p class="lead">Guia rápido de referência: o que captar em cada momento, ganchos prontos e checklist de entrega.</p>
+
+    <span class="eyebrow">
+      Bastidores · Guia Prático
+    </span>
+
+    <h1>
+      Cronograma de gravação
+    </h1>
+
+    <p class="lead">
+      Guia rápido de referência: o que captar em cada momento,
+      ganchos prontos e checklist de entrega.
+    </p>
+
   </div>
 </div>
 
+
+<!-- =========================
+     PROGRESSO
+========================= -->
+
 <div class="progress-wrap">
+
   <div class="progress-card">
-    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-    <div class="progress-label"><b id="progressCount">0/17</b> concluídos</div>
+
+    <div class="progress-track">
+      <div
+        class="progress-fill"
+        id="progressFill">
+      </div>
+    </div>
+
+    <div class="progress-label">
+      <b id="progressCount">0/18</b> concluídos
+    </div>
+
   </div>
+
 </div>
+
 
 <main>
 
+  <!-- =========================
+       ANTES DE SAIR
+  ========================= -->
+
   <section id="sec-antes">
+
     <div class="section-head">
+
       <span class="num">01</span>
-      <h2>Antes de sair</h2>
-      <p>Checklist de 2 minutos antes de ir para o compromisso.</p>
+
+      <h2>
+        Antes de sair
+      </h2>
+
+      <p>
+        Checklist de 2 minutos antes de ir para o compromisso.
+      </p>
+
     </div>
-    <ul class="checklist" id="list-antes"></ul>
+
+    <ul
+      class="checklist"
+      id="list-antes">
+    </ul>
+
   </section>
+
+
+  <!-- =========================
+       MOMENTOS
+  ========================= -->
 
   <section id="sec-momentos">
+
     <div class="section-head">
+
       <span class="num">02</span>
-      <h2>Etapas do roteiro</h2>
-      <p>O que captar em cada momento — marque conforme for gravando.</p>
+
+      <h2>
+        Etapas do roteiro
+      </h2>
+
+      <p>
+        O que captar em cada momento — marque conforme for gravando.
+      </p>
+
     </div>
-    <div class="timeline" id="timeline"></div>
+
+    <div
+      class="timeline"
+      id="timeline">
+    </div>
+
   </section>
+
+
+  <!-- =========================
+       GANCHOS
+  ========================= -->
 
   <section id="sec-ganchos">
+
     <div class="section-head">
+
       <span class="num">03</span>
-      <h2>Banco de ganchos extras</h2>
-      <p>Frases prontas para usar em qualquer momento que estiver livre.</p>
+
+      <h2>
+        Banco de ganchos extras
+      </h2>
+
+      <p>
+        Frases prontas para usar em qualquer momento que estiver livre.
+      </p>
+
     </div>
-    <div class="hooks" id="hooks"></div>
+
+    <div
+      class="hooks"
+      id="hooks">
+    </div>
+
   </section>
+
+
+  <!-- =========================
+       DICAS
+  ========================= -->
 
   <section id="sec-tecnica">
+
     <div class="section-head">
+
       <span class="num">04</span>
-      <h2>Dicas técnicas rápidas</h2>
-      <p>Para facilitar a edição e aumentar a retenção.</p>
+
+      <h2>
+        Dicas técnicas rápidas
+      </h2>
+
+      <p>
+        Para facilitar a edição e aumentar a retenção.
+      </p>
+
     </div>
-    <div class="tips-grid" id="tips"></div>
+
+    <div
+      class="tips-grid"
+      id="tips">
+    </div>
+
   </section>
+
+
+  <!-- =========================
+       BOAS PRÁTICAS
+  ========================= -->
 
   <section id="sec-compliance">
+
     <div class="section-head">
+
       <span class="num">05</span>
-      <h2>Boas Práticas</h2>
+
+      <h2>
+        Boas Práticas
+      </h2>
+
     </div>
+
     <div class="compliance">
-      <h3>Sempre lembrar</h3>
+
+      <h3>
+        Sempre lembrar
+      </h3>
+
       <ul>
-        <li>Lembrar de checar o áudio ambiente (sempre usar microfone).</li>
-        <li>Lembrar de limpar a camera do celular antes da gravação.</li>
-        <li>Sempre faça uma ou duas chamada para ação (CTA).</li>
+
+        <li>
+          Lembrar de checar o áudio ambiente
+          (sempre usar microfone).
+        </li>
+
+        <li>
+          Lembrar de limpar a camera do celular
+          antes da gravação.
+        </li>
+
+        <li>
+          Sempre faça uma ou duas chamada para ação (CTA).
+        </li>
+
       </ul>
+
     </div>
+
   </section>
 
+
+  <!-- =========================
+       ENTREGA
+  ========================= -->
+
   <section id="sec-entrega">
+
     <div class="section-head">
+
       <span class="num">06</span>
-      <h2>Checklist de entrega</h2>
-      <p>Prazo: Enviar rapidamente para aproveitar o conteúdo ainda "quente".</p>
+
+      <h2>
+        Checklist de entrega
+      </h2>
+
+      <p>
+        Prazo: Enviar rapidamente para aproveitar o conteúdo
+        ainda "quente".
+      </p>
+
     </div>
-    <ul class="checklist" id="list-entrega"></ul>
+
+    <ul
+      class="checklist"
+      id="list-entrega">
+    </ul>
+
   </section>
 
 </main>
 
+
+<!-- =========================
+     FOOTER
+========================= -->
+
 <footer>
+
   Cronograma de viagem.
+
   <br>
-  <button class="reset-btn" id="resetBtn">Limpar progresso</button>
+
+  <button
+    class="reset-btn"
+    id="resetBtn">
+    Limpar progresso
+  </button>
+
 </footer>
 
+
 <script>
-const CHECK_ICON = '<svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+/* =====================================================
+   ÍCONE DO CHECK
+===================================================== */
+
+const CHECK_ICON = `
+<svg
+  viewBox="0 0 24 24"
+  fill="none">
+
+  <path
+    d="M5 13l4 4L19 7"
+    stroke="white"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+</svg>
+`;
+
+
+/* =====================================================
+   CHECKLIST ANTES
+===================================================== */
 
 const antesItems = [
+
   "Celular 100% de bateria + powerbank na bolsa",
+
   "Microfone lapela 100%",
+
   "Espaço livre no armazenamento (mínimo 5GB)",
+
   "Limpar a lente da câmera (faz muita diferença!)",
+
   "Testar câmera e áudio antes de sair",
+
   "Avisar a equipe que vem material de bastidor chegando"
+
 ];
+
+
+/* =====================================================
+   CHECKLIST ENTREGA
+===================================================== */
 
 const entregaItems = [
+
   "Subir os vídeos brutos numa pasta compartilhada (Drive/Nuvem)",
+
   "Separar os arquivos por momento (trajeto, evento, lazer, bastidores)",
+
   "Marcar os trechos e takes que você considerou os melhores",
+
   "Avisar a equipe de edição em até 48h para não perder o timing"
+
 ];
+
+
+/* =====================================================
+   MOMENTOS
+===================================================== */
 
 const momentos = [
-  {n:1, titulo:"Saída / Início do trajeto", formato:"Stories · Abertura de Reels",
-   captar:"Malas/bolsa, fechando a porta, dentro do transporte, você contando qual a missão do dia.",
-   ganchos:["Hoje o dia começou cedo e o foco principal é...","Vou mostrar os bastidores de hoje pra vocês..."]},
-  {n:2, titulo:"Espera ou deslocamento longo", formato:"Reels fala-câmera",
-   captar:"Sala de espera, no banco do carona ou saguão. Melhor momento para gravar Reels falado com calma.",
-   ganchos:["Aproveitando essa pausa pra te contar um detalhe que ninguém fala sobre...","Você sabia que esse pequeno erro pode custar muito na sua rotina?"]},
-  {n:3, titulo:"Transição de cenários", formato:"Stories · B-roll silencioso",
-   captar:"Paisagem passando, chegando na cidade/local, você focado(a). Evite falar se o ambiente for ruidoso.",
-   ganchos:["Seguimos! Mesmo na estrada, o suporte continua funcionando.","Mentalizando o que vamos entregar nesse evento de hoje."]},
-  {n:4, titulo:"Chegada no destino principal", formato:"Stories rápido",
-   captar:"Visão em primeira pessoa chegando no local, primeira impressão da estrutura ou ambiente.",
-   ganchos:["Chegamos! E olha só a energia desse lugar..."]},
-  {n:5, titulo:"Compromisso Profissional", formato:"Reels de autoridade · Stories",
-   captar:"Credencial, ambiente, você focado(a) trabalhando ou estudando. Foque no bastidor sem expor dados sigilosos.",
-   ganchos:["Vim me atualizar sobre [seu tema], porque quem para no tempo não entrega resultado.","O que mais me chamou atenção até agora foi..."]},
-  {n:6, titulo:"Momento de Lazer / Respiro", formato:"Stories · Bastidor pessoal",
-   captar:"Ponto turístico, café agradável, ambiente relaxante. Mostre que você tem uma rotina humana.",
-   ganchos:["Profissional também descansa! 😄","Pausa rápida pra recarregar antes de voltar ao foco."]},
-  {n:7, titulo:"Bastidores com equipe ou parceiros", formato:"Stories · Trilha de Reels",
-   captar:"Momentos espontâneos, almoço, conversas de corredor. Não precisa forçar texto, foque na naturalidade.",
-   ganchos:[]},
-  {n:8, titulo:"Encerramento / Retorno", formato:"Reels de fechamento",
-   captar:"Caminho de volta, um resumo em vídeo de 30 segundos sobre qual foi a maior lição do dia.",
-   ganchos:["Voltando com a bagagem cheia de ideias pra aplicar com meus clientes."]}
+
+  {
+    n: 1,
+    titulo: "Saída / Início do trajeto",
+    formato: "Stories · Abertura de Reels",
+
+    captar:
+      "Malas/bolsa, fechando a porta, dentro do transporte, você contando qual a missão do dia.",
+
+    ganchos: [
+      "Hoje o dia começou cedo e o foco principal é...",
+      "Vou mostrar os bastidores de hoje pra vocês..."
+    ]
+  },
+
+  {
+    n: 2,
+    titulo: "Espera ou deslocamento longo",
+    formato: "Reels fala-câmera",
+
+    captar:
+      "Sala de espera, no banco do carona ou saguão. Melhor momento para gravar Reels falado com calma.",
+
+    ganchos: [
+      "Aproveitando essa pausa pra te contar um detalhe que ninguém fala sobre...",
+      "Você sabia que esse pequeno erro pode custar muito na sua rotina?"
+    ]
+  },
+
+  {
+    n: 3,
+    titulo: "Transição de cenários",
+    formato: "Stories · B-roll silencioso",
+
+    captar:
+      "Paisagem passando, chegando na cidade/local, você focado(a). Evite falar se o ambiente for ruidoso.",
+
+    ganchos: [
+      "Seguimos! Mesmo na estrada, o suporte continua funcionando.",
+      "Mentalizando o que vamos entregar nesse evento de hoje."
+    ]
+  },
+
+  {
+    n: 4,
+    titulo: "Chegada no destino principal",
+    formato: "Stories rápido",
+
+    captar:
+      "Visão em primeira pessoa chegando no local, primeira impressão da estrutura ou ambiente.",
+
+    ganchos: [
+      "Chegamos! E olha só a energia desse lugar..."
+    ]
+  },
+
+  {
+    n: 5,
+    titulo: "Compromisso Profissional",
+    formato: "Reels de autoridade · Stories",
+
+    captar:
+      "Credencial, ambiente, você focado(a) trabalhando ou estudando. Foque no bastidor sem expor dados sigilosos.",
+
+    ganchos: [
+      "Vim me atualizar sobre [seu tema], porque quem para no tempo não entrega resultado.",
+      "O que mais me chamou atenção até agora foi..."
+    ]
+  },
+
+  {
+    n: 6,
+    titulo: "Momento de Lazer / Respiro",
+    formato: "Stories · Bastidor pessoal",
+
+    captar:
+      "Ponto turístico, café agradável, ambiente relaxante. Mostre que você tem uma rotina humana.",
+
+    ganchos: [
+      "Profissional também descansa! 😄",
+      "Pausa rápida pra recarregar antes de voltar ao foco."
+    ]
+  },
+
+  {
+    n: 7,
+    titulo: "Bastidores com equipe ou parceiros",
+    formato: "Stories · Trilha de Reels",
+
+    captar:
+      "Momentos espontâneos, almoço, conversas de corredor. Não precisa forçar texto, foque na naturalidade.",
+
+    ganchos: []
+  },
+
+  {
+    n: 8,
+    titulo: "Encerramento / Retorno",
+    formato: "Reels de fechamento",
+
+    captar:
+      "Caminho de volta, um resumo em vídeo de 30 segundos sobre qual foi a maior lição do dia.",
+
+    ganchos: [
+      "Voltando com a bagagem cheia de ideias pra aplicar com meus clientes."
+    ]
+  }
+
 ];
+
+
+/* =====================================================
+   GANCHOS EXTRAS
+===================================================== */
 
 const hooksExtras = [
+
   "Um detalhe que pouca gente te conta sobre a minha área é o seguinte...",
+
   "Preste muita atenção nisso se você está passando por essa situação agora...",
+
   "Recebi uma dúvida no direct ontem que tem tudo a ver com o lugar que estou hoje.",
+
   "Um atraso de voo (ou trânsito) a gente até resolve rápido... O problema é aquele seu pedido de aposentadoria travado no INSS há meses. Sabe como destravar?",
+
   "Esperar nessa fila aqui me lembrou a fila virtual do INSS. Se o seu benefício está em análise há mais de 45 dias, você precisa saber disso...",
+
   "Muita gente sonha em ter tempo para viajar e curtir a vida quando se aposentar. Mas você sabia que o INSS não vai te avisar se o seu tempo de contribuição estiver errado?",
+
   "Estou a quilômetros do escritório hoje, mas acabei de dar entrada na aposentadoria de um cliente pelo computador...",
+
   "A vantagem de ser um escritório digital é que eu posso proteger o seu direito daqui ou de qualquer lugar do Brasil. E o que muita gente de fora não sabe é...",
+
   "Chegando aqui no (nome do evento) e a primeira coisa que eu escutei nos bastidores foi uma mudança no INSS que vai impactar muita gente..."
+
 ];
+
+
+/* =====================================================
+   DICAS
+===================================================== */
 
 const tips = [
-  {t:"Vertical", d:"Sempre grave na proporção 9:16 (em pé), mesmo para vídeos de fundo."},
-  {t:"Luz", d:"Fique de frente para a luz. Evite gravar contra janelas ou sol forte nas costas."},
-  {t:"Áudio", d:"Lugar com muito barulho? Grave apenas imagem e adicione locução (voiceover) depois."},
-  {t:"Duração", d:"Grave blocos curtos de 15 a 30 segundos por ideia. Facilita se errar o texto."},
-  {t:"Respiro", d:"Deixe 3 segundos de silêncio sorrindo no início e no fim de cada fala para facilitar o corte da edição."},
-  {t:"Sobra", d:"Grave sempre um pouco mais do que acha necessário. Sobrar imagem é melhor que faltar."}
+
+  {
+    t: "Vertical",
+    d: "Sempre grave na proporção 9:16 (em pé), mesmo para vídeos de fundo."
+  },
+
+  {
+    t: "Luz",
+    d: "Fique de frente para a luz. Evite gravar contra janelas ou sol forte nas costas."
+  },
+
+  {
+    t: "Áudio",
+    d: "Lugar com muito barulho? Grave apenas imagem e adicione locução (voiceover) depois."
+  },
+
+  {
+    t: "Duração",
+    d: "Grave blocos curtos de 15 a 30 segundos por ideia. Facilita se errar o texto."
+  },
+
+  {
+    t: "Respiro",
+    d: "Deixe 3 segundos de silêncio sorrindo no início e no fim de cada fala para facilitar o corte da edição."
+  },
+
+  {
+    t: "Sobra",
+    d: "Grave sempre um pouco mais do que acha necessário. Sobrar imagem é melhor que faltar."
+  }
+
 ];
 
-function renderChecklist(containerId, items, prefix){
+
+/* =====================================================
+   RENDER CHECKLIST
+===================================================== */
+
+function renderChecklist(containerId, items, prefix) {
+
   const ul = document.getElementById(containerId);
-  ul.innerHTML = items.map((txt,i)=>{
-    const id = prefix+'-'+i;
-    return `<li class="check-item" data-id="${id}">
-      <div class="box"><span style="display:contents">${CHECK_ICON}</span></div>
-      <span class="txt">${txt}</span>
-    </li>`;
+
+  ul.innerHTML = items.map((txt, i) => {
+
+    const id = `${prefix}-${i}`;
+
+    return `
+      <li
+        class="check-item"
+        data-id="${id}">
+
+        <div class="box">
+
+          <span style="display:contents">
+            ${CHECK_ICON}
+          </span>
+
+        </div>
+
+        <span class="txt">
+          ${txt}
+        </span>
+
+      </li>
+    `;
+
   }).join('');
+
 }
 
-function renderTimeline(){
+
+/* =====================================================
+   RENDER TIMELINE
+===================================================== */
+
+function renderTimeline() {
+
   const el = document.getElementById('timeline');
-  el.innerHTML = momentos.map(m=>{
-    const ganchosHtml = m.ganchos.map(g=>`<blockquote>"${g}"</blockquote>`).join('');
-    return `<div class="ticket" data-id="momento-${m.n}">
-      <div class="stub"><span class="n">${String(m.n).padStart(2,'0')}</span><span class="lbl">Etapa</span></div>
-      <div class="perf"></div>
-      <div class="body">
-        <h3>${m.titulo}</h3>
-        <span class="format-tag">${m.formato}</span>
-        <div class="row-label">O que captar</div>
-        <div class="capture">${m.captar}</div>
-        ${ganchosHtml ? `<div class="row-label">Ganchos prontos</div>${ganchosHtml}` : ''}
-        <label class="mark">
-          <div class="box"><span style="display:contents">${CHECK_ICON}</span></div>
-          Gravado
-        </label>
+
+  el.innerHTML = momentos.map(m => {
+
+    const ganchosHtml = m.ganchos
+      .map(g => `<blockquote>"${g}"</blockquote>`)
+      .join('');
+
+    return `
+      <div
+        class="ticket"
+        data-id="momento-${m.n}">
+
+        <div class="stub">
+
+          <span class="n">
+            ${String(m.n).padStart(2, '0')}
+          </span>
+
+          <span class="lbl">
+            Etapa
+          </span>
+
+        </div>
+
+        <div class="perf"></div>
+
+        <div class="body">
+
+          <h3>
+            ${m.titulo}
+          </h3>
+
+          <span class="format-tag">
+            ${m.formato}
+          </span>
+
+          <div class="row-label">
+            O que captar
+          </div>
+
+          <div class="capture">
+            ${m.captar}
+          </div>
+
+          ${
+            ganchosHtml
+              ? `
+                <div class="row-label">
+                  Ganchos prontos
+                </div>
+
+                ${ganchosHtml}
+              `
+              : ''
+          }
+
+          <label class="mark">
+
+            <div class="box">
+              <span style="display:contents">
+                ${CHECK_ICON}
+              </span>
+            </div>
+
+            Gravado
+
+          </label>
+
+        </div>
+
       </div>
-    </div>`;
+    `;
+
   }).join('');
+
 }
 
-function renderHooks(){
-  document.getElementById('hooks').innerHTML = hooksExtras.map(h=>`<div class="hook">${h}</div>`).join('');
+
+/* =====================================================
+   RENDER GANCHOS
+===================================================== */
+
+function renderHooks() {
+
+  document.getElementById('hooks').innerHTML =
+    hooksExtras
+      .map(h => `<div class="hook">${h}</div>`)
+      .join('');
+
 }
 
-function renderTips(){
-  document.getElementById('tips').innerHTML = tips.map(t=>`<div class="tip"><span class="t-icon">${t.t}</span><p>${t.d}</p></div>`).join('');
+
+/* =====================================================
+   RENDER DICAS
+===================================================== */
+
+function renderTips() {
+
+  document.getElementById('tips').innerHTML =
+    tips
+      .map(t => `
+        <div class="tip">
+
+          <span class="t-icon">
+            ${t.t}
+          </span>
+
+          <p>
+            ${t.d}
+          </p>
+
+        </div>
+      `)
+      .join('');
+
 }
 
-renderChecklist('list-antes', antesItems, 'antes');
-renderChecklist('list-entrega', entregaItems, 'entrega');
+
+/* =====================================================
+   RENDER INICIAL
+===================================================== */
+
+renderChecklist(
+  'list-antes',
+  antesItems,
+  'antes'
+);
+
+renderChecklist(
+  'list-entrega',
+  entregaItems,
+  'entrega'
+);
+
 renderTimeline();
 renderHooks();
 renderTips();
 
-const STORAGE_KEY = 'cronograma-viagem-checklist-state';
+
+/* =====================================================
+   LOCAL STORAGE
+===================================================== */
+
+/*
+  Essa é a chave usada dentro do navegador.
+
+  Exemplo:
+
+  localStorage
+  └── cronograma-viagem-checklist-state
+        ├── antes-0: true
+        ├── antes-1: true
+        ├── momento-1: true
+        └── entrega-2: true
+*/
+
+const STORAGE_KEY =
+  'cronograma-viagem-checklist-state';
+
+
+/*
+  Estado atual dos itens.
+
+  Exemplo:
+
+  {
+    "antes-0": true,
+    "antes-1": false,
+    "momento-1": true
+  }
+*/
+
 let state = {};
 
-function allIds(){
+
+/* =====================================================
+   PEGAR TODOS OS IDs
+===================================================== */
+
+function allIds() {
+
   const ids = [];
-  antesItems.forEach((_,i)=>ids.push('antes-'+i));
-  entregaItems.forEach((_,i)=>ids.push('entrega-'+i));
-  momentos.forEach(m=>ids.push('momento-'+m.n));
+
+  antesItems.forEach((_, i) => {
+    ids.push(`antes-${i}`);
+  });
+
+  entregaItems.forEach((_, i) => {
+    ids.push(`entrega-${i}`);
+  });
+
+  momentos.forEach(m => {
+    ids.push(`momento-${m.n}`);
+  });
+
   return ids;
 }
 
-function updateProgress(){
+
+/* =====================================================
+   ATUALIZAR PROGRESSO
+===================================================== */
+
+function updateProgress() {
+
   const ids = allIds();
-  const done = ids.filter(id=>state[id]).length;
-  const pct = Math.round((done/ids.length)*100);
-  document.getElementById('progressFill').style.width = pct+'%';
-  document.getElementById('progressCount').textContent = done+'/'+ids.length;
+
+  const done =
+    ids.filter(id => state[id] === true).length;
+
+  const total = ids.length;
+
+  const pct =
+    total > 0
+      ? Math.round((done / total) * 100)
+      : 0;
+
+  document.getElementById(
+    'progressFill'
+  ).style.width = `${pct}%`;
+
+  document.getElementById(
+    'progressCount'
+  ).textContent = `${done}/${total}`;
+
 }
 
-function applyStateToDOM(){
-  document.querySelectorAll('.check-item').forEach(el=>{
-    const id = el.getAttribute('data-id');
-    el.classList.toggle('done', !!state[id]);
-  });
-  document.querySelectorAll('.ticket').forEach(el=>{
-    const id = el.getAttribute('data-id');
-    el.classList.toggle('done', !!state[id]);
-    const box = el.querySelector('.mark .box');
-    if(box) box.style.background = state[id] ? 'var(--ocre)' : '';
-    if(box) box.style.borderColor = state[id] ? 'var(--ocre)' : '';
-    const svg = el.querySelector('.mark .box svg');
-    if(svg) svg.style.opacity = state[id] ? '1' : '0';
-  });
+
+/* =====================================================
+   APLICAR ESTADO NO HTML
+===================================================== */
+
+function applyStateToDOM() {
+
+  /*
+    Checklist normal
+  */
+
+  document
+    .querySelectorAll('.check-item')
+    .forEach(el => {
+
+      const id =
+        el.getAttribute('data-id');
+
+      el.classList.toggle(
+        'done',
+        state[id] === true
+      );
+
+    });
+
+
+  /*
+    Etapas / tickets
+  */
+
+  document
+    .querySelectorAll('.ticket')
+    .forEach(el => {
+
+      const id =
+        el.getAttribute('data-id');
+
+      const done =
+        state[id] === true;
+
+      el.classList.toggle(
+        'done',
+        done
+      );
+
+      const box =
+        el.querySelector('.mark .box');
+
+      if (box) {
+
+        box.style.background =
+          done
+            ? 'var(--ocre)'
+            : '';
+
+        box.style.borderColor =
+          done
+            ? 'var(--ocre)'
+            : '';
+
+      }
+
+      const svg =
+        el.querySelector('.mark .box svg');
+
+      if (svg) {
+
+        svg.style.opacity =
+          done
+            ? '1'
+            : '0';
+
+      }
+
+    });
+
+
+  /*
+    Atualiza barra de progresso
+  */
+
   updateProgress();
+
 }
 
-function loadState(){
-  try{
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if(saved){
-      state = JSON.parse(saved);
+
+/* =====================================================
+   CARREGAR LOCAL STORAGE
+===================================================== */
+
+function loadState() {
+
+  try {
+
+    const savedState =
+      localStorage.getItem(STORAGE_KEY);
+
+    if (!savedState) {
+
+      state = {};
+
+      applyStateToDOM();
+
+      return;
     }
-  }catch(err){
+
+
+    const parsedState =
+      JSON.parse(savedState);
+
+
+    /*
+      Garante que o valor recuperado
+      realmente seja um objeto.
+    */
+
+    if (
+      parsedState &&
+      typeof parsedState === 'object' &&
+      !Array.isArray(parsedState)
+    ) {
+
+      state = parsedState;
+
+    } else {
+
+      state = {};
+
+    }
+
+  } catch (error) {
+
+    console.error(
+      'Erro ao carregar o progresso:',
+      error
+    );
+
     state = {};
+
   }
+
+
+  /*
+    Depois de carregar os dados,
+    aplica os checks na interface.
+  */
+
   applyStateToDOM();
+
 }
 
-function saveState(){
-  try{
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  }catch(err){
-    console.error('Não foi possível salvar o progresso agora.', err);
+
+/* =====================================================
+   SALVAR LOCAL STORAGE
+===================================================== */
+
+function saveState() {
+
+  try {
+
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify(state)
+    );
+
+  } catch (error) {
+
+    console.error(
+      'Erro ao salvar o progresso:',
+      error
+    );
+
   }
+
 }
 
-function toggle(id){
-  state[id] = !state[id];
-  applyStateToDOM();
+
+/* =====================================================
+   MARCAR / DESMARCAR ITEM
+===================================================== */
+
+function toggle(id) {
+
+  /*
+    Inverte o estado atual.
+
+    true  -> false
+    false -> true
+    undefined -> true
+  */
+
+  state[id] =
+    state[id] !== true;
+
+
+  /*
+    Primeiro salva.
+
+    Assim o estado persistente
+    sempre fica atualizado.
+  */
+
   saveState();
+
+
+  /*
+    Depois atualiza a interface.
+  */
+
+  applyStateToDOM();
+
 }
 
-document.addEventListener('click', (e)=>{
-  const item = e.target.closest('.check-item');
-  if(item){ toggle(item.getAttribute('data-id')); return; }
-  const mark = e.target.closest('.mark');
-  if(mark){
-    const ticket = mark.closest('.ticket');
-    toggle(ticket.getAttribute('data-id'));
-  }
-});
 
-document.getElementById('resetBtn').addEventListener('click', ()=>{
-  if(!confirm('Limpar todo o progresso do checklist?')) return;
-  state = {};
-  applyStateToDOM();
-  try{
-    localStorage.removeItem(STORAGE_KEY);
-  }catch(err){}
-});
+/* =====================================================
+   EVENTOS DE CLIQUE
+===================================================== */
+
+document.addEventListener(
+  'click',
+  event => {
+
+    /*
+      Checklist "Antes" e "Entrega"
+    */
+
+    const item =
+      event.target.closest('.check-item');
+
+    if (item) {
+
+      const id =
+        item.getAttribute('data-id');
+
+      toggle(id);
+
+      return;
+    }
+
+
+    /*
+      Etapas do roteiro
+    */
+
+    const mark =
+      event.target.closest('.mark');
+
+    if (mark) {
+
+      const ticket =
+        mark.closest('.ticket');
+
+      if (!ticket) {
+        return;
+      }
+
+      const id =
+        ticket.getAttribute('data-id');
+
+      toggle(id);
+
+    }
+
+  }
+);
+
+
+/* =====================================================
+   BOTÃO LIMPAR PROGRESSO
+===================================================== */
+
+document
+  .getElementById('resetBtn')
+  .addEventListener(
+    'click',
+    () => {
+
+      const confirmed =
+        confirm(
+          'Limpar todo o progresso do checklist?'
+        );
+
+      if (!confirmed) {
+        return;
+      }
+
+
+      /*
+        Limpa o estado em memória.
+      */
+
+      state = {};
+
+
+      /*
+        Remove o estado salvo
+        do localStorage.
+      */
+
+      try {
+
+        localStorage.removeItem(
+          STORAGE_KEY
+        );
+
+      } catch (error) {
+
+        console.error(
+          'Erro ao limpar o progresso:',
+          error
+        );
+
+      }
+
+
+      /*
+        Atualiza a interface.
+      */
+
+      applyStateToDOM();
+
+    }
+  );
+
+
+/* =====================================================
+   INICIALIZAÇÃO
+===================================================== */
+
+/*
+  Importante:
+
+  Essa função precisa ser executada
+  depois que todos os elementos foram
+  renderizados.
+
+  Ela pega os dados salvos anteriormente
+  e marca novamente os itens.
+*/
 
 loadState();
+
 </script>
 
 </body>
