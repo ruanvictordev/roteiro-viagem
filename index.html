@@ -23,7 +23,7 @@
     margin: 0;
     padding: 0;
     width: 100%;
-    overflow-x: hidden; /* Evita rolagem horizontal indesejada */
+    overflow-x: hidden;
   }
 
   body {
@@ -38,12 +38,6 @@
     font-family: 'Playfair Display', serif;
     margin: 0;
     letter-spacing: .2px;
-  }
-
-  p, div, span, blockquote, li {
-    /* Previne que palavras longas quebrem o layout */
-    overflow-wrap: break-word; 
-    word-wrap: break-word;
   }
 
   .script {
@@ -226,16 +220,20 @@
   .check-item .txt { font-size: 14.5px; color: var(--ink); line-height: 1.4; }
   .check-item.done .txt { color: var(--malva); text-decoration: line-through; text-decoration-color: var(--cinza); }
 
+  /* LINHA DO TEMPO / TICKETS */
   .timeline { display: flex; flex-direction: column; gap: 26px; }
+  
   .ticket {
     position: relative;
     background: #fff;
     border: 1px solid var(--cinza);
     border-radius: 14px;
     display: grid;
-    grid-template-columns: 74px 1fr;
+    /* CORREÇÃO DO BUG: A grid precisa de 3 colunas para os 3 elementos (stub, perf e body) */
+    grid-template-columns: 74px 0px 1fr; 
     overflow: hidden;
   }
+  
   .ticket .stub {
     background: var(--marsala);
     color: var(--offwhite);
@@ -245,6 +243,7 @@
   }
   .ticket .stub .n { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700;}
   .ticket .stub .lbl { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; opacity: .75; margin-top: 4px; text-align: center;}
+  
   .ticket .perf {
     position: relative;
     width: 0;
@@ -258,8 +257,11 @@
   .ticket .perf::before { top: -8px; }
   .ticket .perf::after { bottom: -8px; }
 
-  .ticket .body { padding: 20px 22px 20px 26px; }
-  .ticket .body h3 { font-size: 19px; color: var(--marsala-dark); margin-bottom: 6px;}
+  .ticket .body { 
+    padding: 20px 22px 20px 26px;
+    min-width: 0; /* Previne que o conteúdo estoure o grid em telas menores */
+  }
+  .ticket .body h3 { font-size: 19px; color: var(--marsala-dark); margin-bottom: 6px; line-height: 1.3;}
   .ticket .format-tag {
     display: inline-block; font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase;
     color: var(--ocre); border: 1px solid var(--ocre); border-radius: 20px; padding: 4px 10px; margin-bottom: 12px;
@@ -316,7 +318,7 @@
   }
   .reset-btn:hover { border-color: var(--marsala); color: var(--marsala); }
 
-  /* RESPONSIVIDADE RIGOROSA (Mobile) */
+  /* RESPONSIVIDADE MOBILE (Corrigida) */
   @media (max-width: 600px) {
     .hero { padding: 48px 20px 100px; }
     
@@ -328,7 +330,7 @@
     }
     .strip > div {
       display: flex;
-      flex-direction: column; /* Empilha o título e o texto em telas estreitas */
+      flex-direction: column; 
       align-items: flex-start;
       padding: 12px 20px;
       border-bottom: 1px solid #EBEAE8;
@@ -340,7 +342,7 @@
     .progress-wrap { margin-top: -24px; padding: 0 20px;}
     
     .progress-card {
-      flex-direction: column; /* Empilha a barra e o texto */
+      flex-direction: column; 
       align-items: flex-start;
       gap: 12px;
       padding: 16px 20px;
@@ -352,14 +354,14 @@
 
     .tips-grid { grid-template-columns: 1fr; }
     
+    /* AQUI TAMBÉM GARANTIMOS AS 3 COLUNAS NO MOBILE */
     .ticket { 
-      /* Reduz um pouco a largura da aba lateral para dar mais espaço ao texto */
-      grid-template-columns: 48px 1fr; 
+      grid-template-columns: 56px 0px 1fr; 
     }
-    .ticket .stub .n { font-size: 18px; }
+    .ticket .stub .n { font-size: 20px; }
     .ticket .stub .lbl { font-size: 8px; letter-spacing: 1px;}
     
-    .ticket .body { padding: 18px 16px; }
+    .ticket .body { padding: 16px 14px 16px 18px; }
     .ticket .body h3 { font-size: 17px; }
     
     .check-item { padding: 12px 14px; }
